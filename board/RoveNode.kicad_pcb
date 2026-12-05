@@ -157,7 +157,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C14"
-			(at -4.445 0 0)
+			(at -0.1524 -1.397 0)
 			(layer "F.SilkS")
 			(uuid "c079fa78-993e-44d1-b8e2-a04cef016ddb")
 			(effects
@@ -4701,7 +4701,7 @@
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U3"
-			(at 0 -3.4 90)
+			(at 0 0 0)
 			(layer "F.SilkS")
 			(uuid "03535173-2637-41e8-9f2c-c017e8253a31")
 			(effects
@@ -13178,7 +13178,7 @@
 		(descr "Diode SMA (DO-214AC)")
 		(tags "Diode SMA (DO-214AC)")
 		(property "Reference" "D5"
-			(at 0.0254 0 180)
+			(at 0.0254 0 0)
 			(layer "B.SilkS")
 			(uuid "b66f5843-f3df-420f-844e-1aec83e1d54e")
 			(effects
@@ -17810,9 +17810,9 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C2"
-			(at 2.54 0 0)
+			(at 0 1.27 0)
 			(layer "B.SilkS")
-			(uuid "31e79fcd-1219-4630-8c34-3976b16e554e")
+			(uuid "c9ce7c56-e1bc-4d68-9164-e9a1b0889096")
 			(effects
 				(font
 					(size 1 1)
@@ -17824,7 +17824,7 @@
 		(property "Value" "0.1uF"
 			(at 0 -1.43 0)
 			(layer "B.Fab")
-			(uuid "16bc05c2-3480-43d9-9a37-235bcaffccd9")
+			(uuid "6f7b3a0d-fd43-462f-aefe-a7e396aebcd5")
 			(effects
 				(font
 					(size 1 1)
@@ -17837,7 +17837,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "88d99a89-bf0b-43f7-97c6-3f0f3d076d29")
+			(uuid "a238334e-7292-4dbd-879a-dd807611d63a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17849,7 +17849,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "842fe13e-6485-4338-a548-14a5832d26e2")
+			(uuid "08776c83-31d2-48a2-b31a-9c82c6657919")
 			(effects
 				(font
 					(size 1.27 1.27)

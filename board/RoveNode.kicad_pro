@@ -1245,6 +1245,12 @@
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ield5",
+          "name": "ield5",
+          "show": false
         }
       ],
       "filter_string": "",
